@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "email": "test@gmail.com",
+        "password": "123456",
+        "firstName": "Fred",
+        "lastName": "Rwigema"
+    },
+    {
+        "id": 2,
+        "email": "user@gmail.com",
+        "password": "123456",
+        "firstName": "Test",
+        "lastName": "User"
+    },
+    {
+        "id": 3,
+        "email": "ntwari@gmail.com",
+        "password": "123456",
+        "firstName": "Ntwari",
+        "lastName": "Thiery"
+    },
+    {
+        "id": 4,
+        "email": "fred@gmail.com",
+        "password": "fred123",
+        "firstName": "fred",
+        "lastName": "nshuti"
+    },
+    {
+        "id": 5,
+        "email": "ericc@gmail.com",
+        "password": "45678",
+        "firstName": "Fredd",
+        "lastName": "eric"
+    },
+    {
+        "id": 6,
+        "email": "erick@gmail.com",
+        "password": "erick123",
+        "firstName": "eric",
+        "lastName": "ndayisaba"
+    },
+    {
+        "id": 7,
+        "email": "theo@gmail.com",
+        "password": "theo123",
+        "firstName": "theo",
+        "lastName": "gene"
+    },
+    {
+        "id": 8,
+        "email": "ma@gmail.com",
+        "password": "ma123",
+        "firstName": "ma",
+        "lastName": "nzi"
+    },
+    {
+        "id": 9,
+        "email": "emma@gmail.com",
+        "password": "emma",
+        "firstName": "emma",
+        "lastName": "nuel"
+    }
+]
